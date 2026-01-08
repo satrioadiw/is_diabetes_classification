@@ -26,21 +26,21 @@ st.title('🩺 Diabetes Prediction Test')
 col1, col2 = st.columns(2)
 
 with col1 :
-  Pregnancies = st.slider('Number of Pregnancies', 0.0, 17.0, 6.5)
+  Pregnancies = st.slider('Number of Times Pregnancies', 0.0, 17.0, 6.5)
 with col2 :
-  Glucose = st.slider('Glucose Level', 0.0, 199.0, 100.0)
+  Glucose = st.slider('Plasma Glucose Concentration Level', 0.0, 199.0, 100.0)
 with col1 :
-  BloodPressure = st.slider('Blood Pressure Value', 0.0, 122.0, 60.0)
+  BloodPressure = st.slider('Blood Pressure Value (mm Hg)', 0.0, 122.0, 60.0)
 with col2 :
-  SkinThickness = st.slider('Skin Thickness Value', 0.0, 99.0, 60.0)
+  SkinThickness = st.slider('Skin Thickness Value (mm)', 0.0, 99.0, 60.0)
 with col1 :
-  Insulin = st.slider('Insulin Level', 0.0, 846.0, 350.0)
+  Insulin = st.slider('Insulin Level (mu U/ml)', 0.0, 846.0, 350.0)
 with col2 :
-  BMI = st.slider('BMI Value', 0.0, 67.1, 30.0)
+  BMI = st.slider('BMI Value (kg/m²)', 0.0, 67.1, 30.0)
 with col1 :
   DiabetesPedigreeFunction = st.slider('Diabetes Pedigree Function Value', 0.078, 2.42, 1.0)
 with col2 :
-  Age = st.slider('Age of the Person', 21.0, 81.0, 35.0)
+  Age = st.slider('Age of the Person (years)', 21.0, 81.0, 35.0)
 
 # Code for Prediction
 diab_diagnosis = ''
